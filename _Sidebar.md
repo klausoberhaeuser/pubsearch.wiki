@@ -1,2 +1,2 @@
 - [Home](Home)
-- [Pubsearch Main Page](Pubsearch Main Page)
+- [Main Page](Pubsearch_Main_Page)
